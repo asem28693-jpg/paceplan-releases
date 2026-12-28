@@ -1,6 +1,6 @@
 {
-  "version": "2.1.1",
-  "sha256": "b0df301beb08585cec33e8b3e06ad8ac461d452f1b5f82c998af1fdfe32af36b",
+  "version": "2.1.2",
+  "sha256": "fd8f84bdbc535d69acab2001f3a63070adbb08cfad0d60dea5abb85237561f5e",
   "parts": 5,
-  "notes": "Enam ikon navigasi didesain ulang: dashboard, kalender centang, clipboard, piala, grafik, dan roda gigi. Indikator aktif berbentuk kapsul lime; label dan fungsi tetap sama. Navigasi desktop juga memakai ikon baru. Sebelas rangkaian pengujian kode dan integritas APK lolos; tampilan aktual Android belum diperiksa."
+  "notes": "Mode terang lebih kontras: jumlah race, provinsi, tanggal, status Resmi/Publik/Perkiraan, badge, filter, peringatan serta grafik latihan lebih mudah dibaca. Mode gelap tetap dipertahankan. Data latihan tidak direset. Pengujian regresi dan pemeriksaan tampilan web lulus; APK belum diuji langsung di HP."
 }
