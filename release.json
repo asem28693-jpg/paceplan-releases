@@ -1,6 +1,6 @@
 {
-  "version": "1.5.1",
-  "sha256": "04e1df7841094d41ac3f996f0405a8da6ba12e73040f556cb8306fb4d931f34d",
-  "parts": 4,
-  "notes": "Pengingat latihan otomatis setiap hari latihan pukul 06.00 (waktu HP), atau saat membuka aplikasi setelah jam tersebut jika belum menerima pengingat. Tidak perlu mengatur atau menguji notifikasi. Hari istirahat dan sesi yang sudah selesai/dilewati tidak mengirim pengingat. Izin Android tetap diperlukan. APK telah diperiksa secara statis; notifikasi latar belakang belum diuji di HP."
+  "version": "1.6.0",
+  "sha256": "7000561421ed53b6a5b38cf9617b21051a079764e651a91ab4c4b447aeac2dc9",
+  "parts": 5,
+  "notes": "Pembaruan otomatis saat membuka PacePlan. Tombol Update sekarang mengunduh APK langsung dari aplikasi, memeriksa paket dan tanda tangan, lalu membuka pemasang Android. Tidak memerlukan akun GitHub. Izin sumber pemasangan dan konfirmasi Android tetap diperlukan. Pengingat latihan otomatis, jadwal latihan, dan kalender race tetap tersedia. Alur UI dan struktur APK telah diuji; pemasangan pada perangkat Android belum diuji."
 }
