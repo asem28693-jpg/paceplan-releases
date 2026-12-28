@@ -1,6 +1,6 @@
 {
-  "version": "1.5.0",
-  "sha256": "678cd9785cb2d4fc3b47696d001f50d4212699aa90a392964f79ea49333065c7",
+  "version": "1.5.1",
+  "sha256": "04e1df7841094d41ac3f996f0405a8da6ba12e73040f556cb8306fb4d931f34d",
   "parts": 4,
-  "notes": "PacePlan 1.5.0 — pengingat latihan Android, sesi strength opsional, cek pembaruan dari GitHub, 151 race Indonesia, dan perbaikan penjadwalan race. Data latihan tetap disimpan di HP. APK sudah diperiksa secara statis; pengingat latar belakang belum diuji langsung di HP."
+  "notes": "Pengingat latihan otomatis setiap hari latihan pukul 06.00 (waktu HP), atau saat membuka aplikasi setelah jam tersebut jika belum menerima pengingat. Tidak perlu mengatur atau menguji notifikasi. Hari istirahat dan sesi yang sudah selesai/dilewati tidak mengirim pengingat. Izin Android tetap diperlukan. APK telah diperiksa secara statis; notifikasi latar belakang belum diuji di HP."
 }
