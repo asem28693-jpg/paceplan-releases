@@ -1,6 +1,6 @@
 {
-  "version": "1.8.0",
-  "sha256": "a49542aa6d3cc1db2858183d8df6eff274bec9db9bd660d5bec8e0e90263f3a6",
+  "version": "1.9.0",
+  "sha256": "6586e1cdb7355ad29d56f883bb2b7c45eb6be122e756591088f43e8b0f0aa63d",
   "parts": 5,
-  "notes": "UI Track Studio: kartu latihan, ringkasan terakhir, formulir catatan yang lebih ringkas dan analisis otomatis setelah menyimpan. Evaluasi lokal: jarak vs rencana, durasi, pace, HR terhadap patokan, usaha 1–10, kondisi dan perbandingan sesi sejenis. Analisis dapat dibuka kembali dari riwayat. Data lama dan semua fitur tetap tersedia. APK ditandatangani dengan kunci yang sama; pemeriksaan struktur dan simulasi alur JavaScript lolos, belum diuji di perangkat Android."
+  "notes": "Analisis latihan kini menampilkan indikator zona HR 1–5 berdasarkan HR rata-rata. Pengguna dapat mengatur HR maksimal dengan skema persentase atau batas BPM khusus. Konfigurasi disimpan untuk tiap sesi, dan data zona tersedia dalam CSV. Zona rata-rata bukan durasi di setiap zona. Integrasi smartwatch/Strava belum tersedia. Pemeriksaan struktur APK dan simulasi zona/riwayat lolos; belum diuji di HP Android."
 }
