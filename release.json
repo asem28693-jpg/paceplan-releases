@@ -1,6 +1,6 @@
 {
-  "version": "2.1.2",
-  "sha256": "fd8f84bdbc535d69acab2001f3a63070adbb08cfad0d60dea5abb85237561f5e",
+  "version": "2.1.3",
+  "sha256": "2c1381984bd99a3fc22a88ff0a55ac447640d83228f1ec233656c4319edecaa3",
   "parts": 5,
-  "notes": "Mode terang lebih kontras: jumlah race, provinsi, tanggal, status Resmi/Publik/Perkiraan, badge, filter, peringatan serta grafik latihan lebih mudah dibaca. Mode gelap tetap dipertahankan. Data latihan tidak direset. Pengujian regresi dan pemeriksaan tampilan web lulus; APK belum diuji langsung di HP."
+  "notes": "Perbaikan tampilan kartu Kalkulator pace: padding seimbang, border utuh, tombol Buka rata tengah, teks tidak terpotong dan responsif di layar kecil. Rumus kalkulator serta data latihan tidak diubah."
 }
