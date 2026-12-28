@@ -1,6 +1,6 @@
 {
-  "version": "1.9.0",
-  "sha256": "6586e1cdb7355ad29d56f883bb2b7c45eb6be122e756591088f43e8b0f0aa63d",
+  "version": "2.0.0",
+  "sha256": "916edd35f5277f07c72c9657471d9cad90fbf434bda2696eade2d319f9b59c95",
   "parts": 5,
-  "notes": "Analisis latihan kini menampilkan indikator zona HR 1–5 berdasarkan HR rata-rata. Pengguna dapat mengatur HR maksimal dengan skema persentase atau batas BPM khusus. Konfigurasi disimpan untuk tiap sesi, dan data zona tersedia dalam CSV. Zona rata-rata bukan durasi di setiap zona. Integrasi smartwatch/Strava belum tersedia. Pemeriksaan struktur APK dan simulasi zona/riwayat lolos; belum diuji di HP Android."
+  "notes": "Impor aktivitas lokal FIT, TCX, GPX (satu aktivitas per file, maksimal 8 MB). Pratinjau file, pencocokan sesi, konfirmasi jika catatan sudah ada, pencegahan duplikat, grafik HR dan pace, HR tertinggi, cadence bila tersedia, estimasi elevation gain dan durasi per zona berdasarkan sampel. Tidak membutuhkan login atau API Strava. Data lokasi tidak disimpan atau dikirim. Simulasi dengan fixture FIT/TCX/GPX dan pemeriksaan struktur APK lolos; file ekspor asli Huawei, COROS, Garmin dan penggunaan Android belum diuji."
 }
