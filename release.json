@@ -1,6 +1,6 @@
 {
-  "version": "1.7.0",
-  "sha256": "17640bc5aa6f849f2f41f593f1eba6bca3df847ac21a8ca2e6269dcbbd5ad113",
+  "version": "1.8.0",
+  "sha256": "a49542aa6d3cc1db2858183d8df6eff274bec9db9bd660d5bec8e0e90263f3a6",
   "parts": 5,
-  "notes": "Tampilan baru dengan fokus latihan hari ini, tema yang lebih rapi, serta navigasi dan kartu yang lebih ringkas. Pengingat latihan tetap otomatis secara default, kini dapat diaktifkan/nonaktifkan dari Lainnya > Pengingat & pembaruan. Pilihan nonaktif membatalkan jadwal notifikasi dan disimpan. Pembaruan langsung dari aplikasi tetap tersedia. APK bertanda tangan sama, lulus verifikasi struktur dan simulasi UI, belum diuji di perangkat Android."
+  "notes": "UI Track Studio: kartu latihan, ringkasan terakhir, formulir catatan yang lebih ringkas dan analisis otomatis setelah menyimpan. Evaluasi lokal: jarak vs rencana, durasi, pace, HR terhadap patokan, usaha 1–10, kondisi dan perbandingan sesi sejenis. Analisis dapat dibuka kembali dari riwayat. Data lama dan semua fitur tetap tersedia. APK ditandatangani dengan kunci yang sama; pemeriksaan struktur dan simulasi alur JavaScript lolos, belum diuji di perangkat Android."
 }
