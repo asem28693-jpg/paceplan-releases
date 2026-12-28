@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0",
-  "sha256": "916edd35f5277f07c72c9657471d9cad90fbf434bda2696eade2d319f9b59c95",
+  "version": "2.1.0",
+  "sha256": "0349da315da7e37436455f414893cd92c9a9b89333d5ff5aad7eb84343c0d2af",
   "parts": 5,
-  "notes": "Impor aktivitas lokal FIT, TCX, GPX (satu aktivitas per file, maksimal 8 MB). Pratinjau file, pencocokan sesi, konfirmasi jika catatan sudah ada, pencegahan duplikat, grafik HR dan pace, HR tertinggi, cadence bila tersedia, estimasi elevation gain dan durasi per zona berdasarkan sampel. Tidak membutuhkan login atau API Strava. Data lokasi tidak disimpan atau dikirim. Simulasi dengan fixture FIT/TCX/GPX dan pemeriksaan struktur APK lolos; file ekspor asli Huawei, COROS, Garmin dan penggunaan Android belum diuji."
+  "notes": "Penyempurnaan UI beranda dan progres, akses cepat, filter sumber aktivitas, perhitungan jarak dan pace/HR yang lebih tepat, penanda latihan tambahan, pencarian sesi mendatang lintas minggu, pemulihan JSON hingga 8 MB, status izin kanal notifikasi, dan pengamanan CSV. Sepuluh rangkaian pengujian kode serta integritas APK lolos; pemasangan dan alarm pada perangkat Android asli serta file ekspor jam asli belum diuji."
 }
