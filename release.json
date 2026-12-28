@@ -1,6 +1,6 @@
 {
-  "version": "2.1.0",
-  "sha256": "0349da315da7e37436455f414893cd92c9a9b89333d5ff5aad7eb84343c0d2af",
+  "version": "2.1.1",
+  "sha256": "b0df301beb08585cec33e8b3e06ad8ac461d452f1b5f82c998af1fdfe32af36b",
   "parts": 5,
-  "notes": "Penyempurnaan UI beranda dan progres, akses cepat, filter sumber aktivitas, perhitungan jarak dan pace/HR yang lebih tepat, penanda latihan tambahan, pencarian sesi mendatang lintas minggu, pemulihan JSON hingga 8 MB, status izin kanal notifikasi, dan pengamanan CSV. Sepuluh rangkaian pengujian kode serta integritas APK lolos; pemasangan dan alarm pada perangkat Android asli serta file ekspor jam asli belum diuji."
+  "notes": "Enam ikon navigasi didesain ulang: dashboard, kalender centang, clipboard, piala, grafik, dan roda gigi. Indikator aktif berbentuk kapsul lime; label dan fungsi tetap sama. Navigasi desktop juga memakai ikon baru. Sebelas rangkaian pengujian kode dan integritas APK lolos; tampilan aktual Android belum diperiksa."
 }
