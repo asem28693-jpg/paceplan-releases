@@ -1,5 +1,5 @@
 'use strict';
-const BUILD='220-androidweb1';
+const BUILD='230-androidweb1';
 const CACHE='paceplan-android-web-'+BUILD;
 const ROOT=new URL('./',self.location.href);
 const files=['./','./index.html','./app.js?v='+BUILD,'./races.js?v='+BUILD,'./android-web.js?v='+BUILD,'./android-web.css?v='+BUILD,'./hero-run.jpg','./paceplan-logo.png','./manifest.webmanifest','./icons/icon-180.png','./icons/icon-192.png','./icons/icon-512.png','./icons/icon-maskable.png'];

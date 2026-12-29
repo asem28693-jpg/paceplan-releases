@@ -1,5 +1,5 @@
 'use strict';
-const BUILD='220-ios1';
+const BUILD='230-ios1';
 const CACHE='paceplan-iphone-'+BUILD;
 const ROOT=new URL('./',self.location.href);
 const files=['./','./index.html','./app.js?v='+BUILD,'./races.js?v='+BUILD,'./ios.js?v='+BUILD,'./ios.css?v='+BUILD,'./hero-run.jpg','./paceplan-logo.png','./manifest.webmanifest','./icons/icon-180.png','./icons/icon-192.png','./icons/icon-512.png','./icons/icon-maskable.png'];
