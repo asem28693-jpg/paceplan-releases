@@ -1,6 +1,6 @@
 {
-  "version": "2.1.3",
-  "sha256": "2c1381984bd99a3fc22a88ff0a55ac447640d83228f1ec233656c4319edecaa3",
+  "version": "2.2.0",
+  "sha256": "3015b5d11a5255bace266bc61c5aa124bf2251e3ece332ce1dcf85735bb0cd4e",
   "parts": 5,
-  "notes": "Perbaikan tampilan kartu Kalkulator pace: padding seimbang, border utuh, tombol Buka rata tengah, teks tidak terpotong dan responsif di layar kecil. Rumus kalkulator serta data latihan tidak diubah."
+  "notes": "100 skenario virtual QA: simpan otomatis onboarding, pertahankan target dan jarak race, kalkulator pace hingga detik, salinan pemulihan data, validasi olahraga impor."
 }
