@@ -1,6 +1,6 @@
 {
-  "version": "2.2.0",
-  "sha256": "3015b5d11a5255bace266bc61c5aa124bf2251e3ece332ce1dcf85735bb0cd4e",
+  "version": "2.3.0",
+  "sha256": "74092e395d80ffd462360380d5473f71c5e78e27c4c133b4f80c57509b0e8f62",
   "parts": 5,
-  "notes": "100 skenario virtual QA: simpan otomatis onboarding, pertahankan target dan jarak race, kalkulator pace hingga detik, salinan pemulihan data, validasi olahraga impor."
+  "notes": "UI sport premium: palet grafit dan lime, beranda ringkas, form onboarding bersih, kartu race dan progres lebih sederhana, navigasi kompak, tema terang kontras. Fungsi dan penyimpanan tetap sama. 100 skenario QA lulus."
 }
